@@ -1,0 +1,22 @@
+{
+  "serial_port": "/dev/ttyACM0",
+  "baud_rate": 9600,
+  "update_interval": 0.05,
+  "num_faders": 5,
+  "split_char": "|",
+  "dry_run": false,
+  "fader_mapping": {
+    "0": "master",
+    "1": "unbound",
+    "2": ["firefox", "jellyfin media player"],
+    "3": "spotify",
+    "4": ["WEBRTC VoiceEngine", "chromium"]
+  },
+  "fader_setup": {
+    "0": {"min_val": 0, "max_val": 1023, "exp": 0.4},
+    "1": {"min_val": 0, "max_val": 1023, "exp": 0.4},
+    "2": {"min_val": 0, "max_val": 1023, "exp": 0.4},
+    "3": {"min_val": 0, "max_val": 1023, "exp": 0.4},
+    "4": {"min_val": 0, "max_val": 1023, "exp": 0.4}
+  }
+}
